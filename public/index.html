@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="How the Likepad Chrome extension handles X posts, wallet keys, SOL transactions and data retention.">
+<title>Privacy policy · Likepad</title>
+<link rel="stylesheet" href="privacy.css"><link rel="icon" href="mark.svg"></head>
+<body><header><img src="mark.svg" width="38" height="36" alt="">likepad</header>
+<main><h1>Privacy policy</h1>
+<p class="date">Chrome extension · Effective 12 December 2026</p>
+<p>Likepad uses a manual Like on X to trigger a local test or a live coin launch on pump.fun. The extension starts off. You choose the mode, filters, wallet amounts and session limits.</p>
+<section><h2>What a Like shares</h2>
+<p>While enabled, the extension reads the selected post’s visible text, author, link, photo URL, badge and engagement counts. It uses these to check your filters and select a name and ticker. It does not scan your timeline, click Like for you or send your browsing history to the developer.</p>
+<p><strong>Test mode</strong> processes that information on your device. It does not publish the post or send a transaction. X still receives the Like you make on its website.</p>
+<p><strong>Live mode</strong> checks service availability and wallet funds. A matching Like can publish content and spend real SOL without another prompt. Only use public posts that you have permission to republish. A post creator’s identity may be visible in the source link.</p></section>
+<section><h2>Who receives information</h2>
+<p><strong>X’s photo host</strong> receives the photo request when Likepad prepares artwork. <strong>pump.fun</strong> receives an availability check. Likepad omits account cookies when it makes these requests.</p>
+<p><strong>ArDrive Turbo and Arweave</strong> receive and distribute the coin image, name, ticker, description and source URL. Likepad uses a temporary upload identity. It retrieves the files from the gateway to check that the bytes match.</p>
+<p><strong>Solana’s public RPC service</strong> receives public wallet addresses, balance requests, simulations, signed transactions and status checks. Pump’s on-chain program processes the launch and buys. Wallet addresses, amounts, fees, mint, content reference and transactions are visible on the public ledger. Opening a receipt sends its transaction identifier to Solana Explorer.</p>
+<p>Network services can see ordinary connection details such as IP addresses and request times. The privacy page host can receive similar details when you visit this page.</p>
+<p class="warning">Uploads and on-chain records can be permanent. Even if the launch fails, an uploaded photo or description can remain public. An Unlike, deactivation or uninstall cannot remove public records.</p></section>
+<section><h2>Wallets and local storage</h2>
+<p>Likepad generates dedicated signing keys on your device. It stores the password-encrypted vault locally using AES-GCM. It does not send your password or private signing keys to a server. During an armed live session, the extension retains unlocked signing material in Chrome’s extension session memory. Stopping the session removes that authorization. Closing Chrome clears session storage.</p>
+<p>Wallet addresses, presets, filters, preferences and receipts remain in this browser profile. The current session keeps a recent result, duplicate checks and skip counts. Receipt storage keeps recent transactions, those less than a day old and unresolved transactions. Receipts include the source link, coin details, amounts, public wallet and transaction references.</p>
+<p>A keypair backup you download is <strong>unencrypted</strong>. Anyone with that file can spend from the wallet. Keep it securely offline. The developer cannot recover your password or funds.</p></section>
+<section><h2>Your controls</h2>
+<p>Use the Overview switch to stop new launches. Stop a session before changing accounts. Edit amounts under Wallets and matching rules under Filters. Back up every funded wallet before removing the extension. Removing it from Chrome clears extension storage. Manage downloaded backups separately.</p>
+<p>For a privacy question, use the publisher contact information on Likepad’s Chrome Web Store listing when available. Never send a password, private key or backup to support.</p></section>
+<section><h2>Limited use</h2>
+<p>Likepad’s use of information received from Google APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data">Chrome Web Store User Data Policy</a>, including its Limited Use requirements. Likepad uses data only to provide its user-facing features. It has no advertising, analytics, third-party tracking or remote AI service. The developer does not sell user data, use it for credit decisions or provide it for targeted advertising.</p></section>
+</main></body></html>
