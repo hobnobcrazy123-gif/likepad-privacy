@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="privacy.css"><link rel="icon" href="mark.svg"></head>
 <body><header><img src="mark.svg" width="38" height="36" alt="">likepad</header>
 <main><h1>Privacy policy</h1>
-<p class="date">Chrome extension · Effective 12 December 2026</p>
+<p class="date">Chrome extension · Effective 13 December 2026</p>
 <p>Likepad uses a manual Like on X to trigger a local test or a live coin launch on pump.fun. The extension starts off. You choose the mode, filters, wallet amounts and session limits.</p>
 <section><h2>What a Like shares</h2>
 <p>While enabled, the extension reads the selected post’s visible text, author, link, photo URL, badge and engagement counts. It uses these to check your filters and select a name and ticker. It does not scan your timeline, click Like for you or send your browsing history to the developer.</p>
@@ -20,7 +20,8 @@
 <p>Network services can see ordinary connection details such as IP addresses and request times. The privacy page host can receive similar details when you visit this page.</p>
 <p class="warning">Uploads and on-chain records can be permanent. Even if the launch fails, an uploaded photo or description can remain public. An Unlike, deactivation or uninstall cannot remove public records.</p></section>
 <section><h2>Wallets and local storage</h2>
-<p>Likepad generates dedicated signing keys on your device or restores a Solana keypair backup file you choose. Backup files are read locally. It stores the password-encrypted vault locally using AES-GCM. It does not send your password or private signing keys to a server. During an armed live session, the extension retains unlocked signing material in Chrome’s extension session memory. Stopping the session removes that authorization. Closing Chrome clears session storage.</p>
+<p>Likepad generates keys and recovery phrases on your device. Recovery words and Solana keypair files are processed locally. Where applicable, the recovery entropy is encrypted in the vault. Never share a recovery phrase. It stores the password-encrypted vault locally using AES-GCM. It does not send your password, recovery words or private signing keys to a server. During an armed live session, the extension retains unlocked signing material in Chrome’s extension session memory. Stopping the session removes that authorization. Closing Chrome clears session storage.</p>
+<p>When you review a withdrawal, PublicNode receives the source and destination addresses and an unsigned transfer simulation. The review details are held in trusted browser session storage and expire for approval after 90 seconds. After you confirm, Likepad sends the signed transfer through PublicNode. Amounts, sender and recipient become public on Solana. Transfer receipts include the public recipient and fee.</p>
 <p>Wallet addresses, presets, filters, preferences and receipts remain in this browser profile. The current session keeps a recent result, duplicate checks and skip counts. Receipt storage keeps recent transactions, those less than a day old and unresolved transactions. Receipts include the source link, coin details, amounts, public wallet and transaction references.</p>
 <p>A keypair backup you download is <strong>unencrypted</strong>. Anyone with that file can spend from the wallet. Keep it securely offline. The developer cannot recover your password or funds.</p></section>
 <section><h2>Your controls</h2>
